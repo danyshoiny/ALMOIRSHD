@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="مرشد نفسي وتربوي صوتي ذكي - تطبيق موبايل للاستشارات النفسية والتربوية بالصوت">
+    <meta name="keywords" content="مرشد نفسي, استشارات صوتية, دعم نفسي, طلاب, ذكاء اصطناعي">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0f0f1e">
+    <title>المرشد الصوتي - دعم نفسي للطلاب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="header-icon">🧠💚</div>
+            <h1>المرشد النفسي الصوتي</h1>
+            <p class="subtitle">تحدث معي بكل أريحية - أنا هنا للاستماع ومساعدتك</p>
+        </header>
+
+        <!-- Voice Interface -->
+        <div class="voice-interface">
+            <!-- Status Indicator -->
+            <div class="status-container">
+                <div class="status-text" id="statusText">اضغط الزر للبدء 🎤</div>
+                <div class="status-indicator" id="statusIndicator">
+                    <div class="indicator-dot"></div>
+                </div>
+            </div>
+
+            <!-- Large Voice Button -->
+            <div class="voice-button-container">
+                <button id="voiceBtn" class="voice-btn" aria-label="اضغط للتحدث">
+                    <div class="voice-icon">🎤</div>
+                    <div class="voice-text">اضغط للتحدث</div>
+                </button>
+            </div>
+
+            <!-- Transcript Display -->
+            <div class="transcript-container" id="transcriptContainer">
+                <div class="transcript-label">ما قلته:</div>
+                <div class="transcript-text" id="transcriptText"></div>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="messages-container">
+            <div class="messages" id="messages">
+                <div class="welcome-message">
+                    <h2>مرحباً بك 🌟</h2>
+                    <p>
+                        اضغط على الزر الكبير وابدأ بالتحدث عن أي مشكلة تواجهك.
+                        <br><br>
+                        <strong>💡 نصيحة:</strong> تحدث بوضوح وانتظر حتى تنتهي من كلامك ثم اضغط الزر مرة أخرى.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>💚 المرشد النفسي الصوتي - مساعدك الشخصي للصحة النفسية</p>
+            <p style="font-size: 0.85rem; margin-top: 10px; opacity: 0.7;">
+                تطبيق صوتي مخصص للأجهزة المحمولة
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
